@@ -1,0 +1,3 @@
+#!/bin/sh
+exec 2>&1
+exec /data/apps/dbus-ebyte/driver/start-ebyte.sh TTY

@@ -1,0 +1,14 @@
+cp -rf /data/apps/dbus-ebyte/service/log /data/apps/dbus-ebyte/service/run /data/apps/dbus-ebyte/service/run~ /data/apps/dbus-ebyte/service/supervise -t /data/apps/overlay-fs/data/service-templates/upper/dbus-ebyte
+The app "dbus-ebyte" was already added to the directory "/opt/victronenergy/service-templates" in the config file.
+
+#################################
+# First activation instructions #
+#################################
+
+CUSTOM SETTINGS: If you want to add custom settings, then check the settings you want to change in "/data/apps/dbus-ebyte/config.default.ini"
+                 and add them to "/data/etc/dbus-ebyte/config.ini" to persist future driver updates.
+
+
+*** dbus-ebyte v0.1 was installed. ***
+
+

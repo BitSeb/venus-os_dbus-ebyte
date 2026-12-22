@@ -1,0 +1,10 @@
+[DEFAULT]
+
+; --------- Set logging level ---------
+; ERROR: Only errors are logged
+; WARNING: Errors and warnings are logged
+; INFO: Errors, warnings, and info messages are logged
+; DEBUG: Errors, warnings, info, and debug messages are logged
+LOGGING = INFO
+
+PUBLISH_CONFIG_VALUES = False
